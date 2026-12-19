@@ -335,6 +335,12 @@ fbq('trackCustom', 'VisitaEspanol');
 .cap-intro-video video:focus-visible{outline:2px solid #00c9ed;outline-offset:3px}
 .cap-intro-video figcaption{font-size:.8rem;color:#9eafc9;margin-top:8px}
 @media(max-width:767px){.cap-intro{grid-template-columns:minmax(0,1fr);grid-template-areas:"heading" "video" "copy";row-gap:14px;margin-bottom:28px}.cap-intro-video{justify-self:start;max-width:320px}}
+@media(min-width:1024px){
+.cap-intro{grid-template-columns:minmax(0,1fr) clamp(380px,42%,620px);grid-template-rows:1fr 1fr}
+.cap-intro .cap-heading{align-self:end}
+.cap-intro-copy{align-self:start}
+.cap-intro-video{max-width:620px}
+}
 </style>
 </head>
 <body>
